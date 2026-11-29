@@ -1,0 +1,8 @@
+data/
+checkpoints/
+*.pth
+plots/
+visualizations/
+__pycache__/
+*.pyc
+NAFNet/
